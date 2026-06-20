@@ -5,7 +5,7 @@ class Bank_Account:
         
 
     def balance(self,balance):
-        self.__balance = balance
+        self.__balance = balance 
         self.__balance = balance
         print(f"The balance amount is {self.__balance}₹")
 
